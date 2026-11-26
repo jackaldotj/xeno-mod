@@ -8,9 +8,9 @@ Either way, everyone in the group needs the mod installed, including the host, a
 needs the same version (and the same download: normal or Always-Xeno).
 
 
-=============================================================================================
+
 PART 1: INSTALL BY HAND
-=============================================================================================
+
 
 INSTALL
 1. Close Species: Unknown.
@@ -42,9 +42,9 @@ UPDATE TO A NEW VERSION
 3. Delete the old Xeno mod zip and any old XenoMod folder so they don't get mixed up.
 
 
-=============================================================================================
+
 PART 2: INSTALL WITH THE OPTIONAL INSTALLER
-=============================================================================================
+
 
 The installer is a separate, optional download on the mod page ("Installer scripts"). It holds
 "Install Xeno Mod.bat" and "Uninstall Xeno Mod.bat" and works with both mod downloads, normal and
@@ -85,9 +85,9 @@ UPDATE TO A NEW VERSION
    "Install Xeno Mod.bat" again.
 
 
-=============================================================================================
+
 WHAT GETS INSTALLED
-=============================================================================================
+
 All inside the game folder, ...\steamapps\common\Species Unknown\SpeciesUnknown:
   Binaries\Win64\dwmapi.dll                UE4SS loader, which starts UE4SS with the game
   Binaries\Win64\ue4ss\                    UE4SS, the open-source mod loader the mod runs on: a
